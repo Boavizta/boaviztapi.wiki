@@ -1,5 +1,3 @@
-# Release Process
-
 The instructions below assume that you have commit rights on the project and have agreed with the community that a release is due.
 
 * Make sure your local copy of the code is up to date and run BoaviztAPI locally
@@ -8,6 +6,7 @@ The instructions below assume that you have commit rights on the project and hav
 * Test the API on (https://dev.api.boavizta.org/)
 * Check that the [dev version of DataVizta](https://boavizta-dataviz.cmakers.io/cloudimpact) works fine and reflects the latest changes
 * If everything is OK, generate a new release from https://github.com/Boavizta/boaviztapi/releases
+  * Create a new tag 'vx.x.x' as part of it
 * Pull the branch `run-clever`, merge the changes from `main` and push. This will update the demo of the API.
 * Change the version number in the file `pyproject.toml` to the next version number + '-SNAPSHOT', commit and push to main
 * Create a new [milestone](https://github.com/Boavizta/boaviztapi/milestones) for the next release and close the one for the release you just made
