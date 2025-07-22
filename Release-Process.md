@@ -8,5 +8,8 @@ The instructions below assume that you have commit rights on the project and hav
 * Test the API on (https://dev.api.boavizta.org/)
 * Check that the [dev version of DataVizta](https://boavizta-dataviz.cmakers.io/cloudimpact) works fine and reflects the latest changes
 * If everything is OK, generate a new release from https://github.com/Boavizta/boaviztapi/releases
+* Pull the branch `run-clever`, merge the changes from `main` and push. This will update the demo of the API.
 * Change the version number in the file `pyproject.toml` to the next version number + '-SNAPSHOT', commit and push to main
 * Create a new [milestone](https://github.com/Boavizta/boaviztapi/milestones) for the next release
+
+Finally tell the community that the new release is available.
