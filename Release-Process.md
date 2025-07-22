@@ -10,6 +10,6 @@ The instructions below assume that you have commit rights on the project and hav
 * If everything is OK, generate a new release from https://github.com/Boavizta/boaviztapi/releases
 * Pull the branch `run-clever`, merge the changes from `main` and push. This will update the demo of the API.
 * Change the version number in the file `pyproject.toml` to the next version number + '-SNAPSHOT', commit and push to main
-* Create a new [milestone](https://github.com/Boavizta/boaviztapi/milestones) for the next release
+* Create a new [milestone](https://github.com/Boavizta/boaviztapi/milestones) for the next release and close the one for the release you just made
 
 Finally tell the community that the new release is available.
