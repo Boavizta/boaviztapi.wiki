@@ -10,6 +10,7 @@ The instructions below assume that you have commit rights on the project and hav
 * If everything is OK, generate a new release from https://github.com/Boavizta/boaviztapi/releases
   * Create a new tag 'vx.x.x' as part of it
   * Automatically generate the release notes
+  * Check the Github Actions triggered by the release, and that the image is available in the [container registry](https://github.com/Boavizta/boaviztapi/pkgs/container/boaviztapi)
 * Pull the branch `run-clever`, merge the changes from `main` and push. This will update the demo of the API.
 * Change the version number in the file `pyproject.toml` to the next version number, commit and push to main
 * Create a new [milestone](https://github.com/Boavizta/boaviztapi/milestones) for the next release and close the one for the release you just made
