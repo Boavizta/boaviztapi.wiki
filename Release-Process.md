@@ -13,13 +13,14 @@ The instructions below assume that you have commit rights on the project and hav
   * Wait until it's deployed (check the version on https://dev.api.boavizta.org/docs)
   * Test the API on (https://dev.api.boavizta.org/)
   * Check that the [dev version of DataVizta](https://boavizta-dataviz.cmakers.io/cloudimpact) works fine and reflects the latest changes
-* If everything is OK, generate a new release from https://github.com/Boavizta/boaviztapi/releases
+* If everything is OK, generate a new release from the [Releases page](https://github.com/Boavizta/boaviztapi/releases)
   * Create a new tag 'vx.x.x' as part of it
   * Automatically generate the release notes
-  * Check the Github Actions triggered by the release, and that the image is available in the [container registry](https://github.com/Boavizta/boaviztapi/pkgs/container/boaviztapi)
+  * Check the Github Actions triggered by the release have passed
+  * Check that the image is available in the [container registry](https://github.com/Boavizta/boaviztapi/pkgs/container/boaviztapi)
 * Update the main Clever Cloud deployment
-  * Synchronize the branch `run-clever` with your tag
-* Move to next version
+  * Synchronize the branch `run-clever` with your tag (e.g. `git reset --hard vx.x.x`)
+* Move to the next version
   * Change the version number in the file `pyproject.toml` to the next version number, create and merge a PR
   * Create a new [milestone](https://github.com/Boavizta/boaviztapi/milestones) for the next release and close the one for the release you just made
 
