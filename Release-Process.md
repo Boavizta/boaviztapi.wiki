@@ -1,13 +1,16 @@
 The instructions below assume that you have commit rights on the project and have agreed with the community that a release is due.
 
-* Make sure your local copy of the code is up to date and run BoaviztAPI locally
+* Test the release locally
+  * Make sure your local copy of the code is up to date
+  * Build and run the API locally (`make docker-build-development docker-run-development`)
+  * Test in your browser at http://localhost:5000
 * Check the version number in the file `pyproject.toml` matches your release
   * If not, use [`poetry version`](https://python-poetry.org/docs/cli/#version) to update it, e.g. `poetry version patch`
   * Create and merge a PR with the change
 * Check the dev Clever Cloud deployment 
-  * Synchronize the branch `dev-clever` with your tag (e.g. `git reset --hard v1.3.13`)
-  * Wait for the Github Action to generate the `requirements.txt` file on that branch
-  * Wait 5/10 minutes for it to be deployed
+  * Synchronize the branch `dev-clever` with your release (e.g. `git reset --hard origin/main`)
+  * Wait for the Github Action to generate the `requirements.txt` file on that branch (see [Github Actions](https://github.com/Boavizta/boaviztapi/actions))
+  * Wait until it's deployed (check the version on https://dev.api.boavizta.org/docs)
   * Test the API on (https://dev.api.boavizta.org/)
   * Check that the [dev version of DataVizta](https://boavizta-dataviz.cmakers.io/cloudimpact) works fine and reflects the latest changes
 * If everything is OK, generate a new release from https://github.com/Boavizta/boaviztapi/releases
