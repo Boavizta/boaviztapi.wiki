@@ -16,11 +16,11 @@ The instructions below assume that you have commit rights on the project and hav
 * If everything is OK, generate a new release from the [Releases page](https://github.com/Boavizta/boaviztapi/releases)
   * Create a new tag 'vx.x.x' as part of it
   * Automatically generate the release notes
-  * Check the Github Actions triggered by the release have passed
+  * Check the [Github Actions](https://github.com/Boavizta/boaviztapi/actions) triggered by the release have passed
   * Check that the image is available in the [container registry](https://github.com/Boavizta/boaviztapi/pkgs/container/boaviztapi)
 * Update the main Clever Cloud deployment
   * Synchronize the branch `run-clever` with your tag (e.g. `git reset --hard vx.x.x`)
-  * Wait for the Github Action to generate the `requirements.txt` file on that branch (see [Github Actions](https://github.com/Boavizta/boaviztapi/actions))
+  * Wait for the [Github Action](https://github.com/Boavizta/boaviztapi/actions) to generate the `requirements.txt` file on that branch (see [Github Actions](https://github.com/Boavizta/boaviztapi/actions))
   * Wait for it to be deployed (check the version on https://api.boavizta.org/docs)
   * Test the [production API](https://api.boavizta.org/)
   * Test the [production DataVizta](https://datavizta.boavizta.org/)
