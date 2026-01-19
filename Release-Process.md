@@ -8,7 +8,7 @@ The instructions below assume that you have commit rights on the project and hav
   * If not, use [`poetry version`](https://python-poetry.org/docs/cli/#version) to update it, e.g. `poetry version patch`
   * Create and merge a PR with the change
 * Check the dev Clever Cloud deployment 
-  * Synchronize the branch `dev-clever` with your release (e.g. `git reset --hard origin/main`)
+  * Synchronize the branch `dev-clever` with your release (e.g. `git checkout dev-clever && git reset --hard origin/main`)
   * Wait for the Github Action to generate the `requirements.txt` file on that branch (see [Github Actions](https://github.com/Boavizta/boaviztapi/actions))
   * Wait until it's deployed (check the version on https://dev.api.boavizta.org/docs)
   * Test the [dev API](https://dev.api.boavizta.org/)
