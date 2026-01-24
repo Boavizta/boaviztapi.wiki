@@ -4,8 +4,11 @@ The instructions below assume that you have commit rights on the project and hav
   * Make sure your local copy of the code is up to date
   * Build and run the API locally (`make docker-build-development docker-run-development`)
   * Test in your browser at http://localhost:5000
-* Check the version number in the file `pyproject.toml` matches your release
-  * If not, use [`poetry version`](https://python-poetry.org/docs/cli/#version) to update it, e.g. `poetry version patch`
+* Update version in code
+  * Check the version number in the file `pyproject.toml` matches your release
+    * If not, use [`poetry version`](https://python-poetry.org/docs/cli/#version) to update it, e.g. `poetry version patch`
+  * Check the version number in the file `serverless.yml` matches your release
+    * If not, update the version
   * Create and merge a PR with the change
 * Check the dev Clever Cloud deployment 
   * Synchronize the branch `dev-clever` with your release (e.g. `git checkout dev-clever && git reset --hard origin/main`)
@@ -25,7 +28,6 @@ The instructions below assume that you have commit rights on the project and hav
   * Test the [production API](https://api.boavizta.org/)
   * Test the [production DataVizta](https://datavizta.boavizta.org/)
 * Move to the next version
-  * Change the version number in the file `pyproject.toml` to the next version number, create and merge a PR
   * Create a new [milestone](https://github.com/Boavizta/boaviztapi/milestones) for the next release and close the one for the release you just made
 
 Finally tell the community that the new release is available.
