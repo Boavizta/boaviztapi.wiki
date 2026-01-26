@@ -7,8 +7,6 @@ The instructions below assume that you have commit rights on the project and hav
 * Update version in code
   * Check the version number in the file `pyproject.toml` matches your release
     * If not, use [`poetry version`](https://python-poetry.org/docs/cli/#version) to update it, e.g. `poetry version patch`
-  * Check the version number in the file `serverless.yml` matches your release
-    * If not, update the version
   * Create and merge a PR with the change
 * Check the dev Clever Cloud deployment 
   * Synchronize the branch `dev-clever` with your release (e.g. `git checkout dev-clever && git reset --hard origin/main`)
