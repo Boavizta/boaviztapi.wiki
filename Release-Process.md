@@ -15,7 +15,7 @@ The instructions below assume that you have commit rights on the project and hav
   * Wait for the Github Action to generate the `requirements.txt` file on that branch (see [Github Actions](https://github.com/Boavizta/boaviztapi/actions))
   * Wait until it's deployed (check the version on https://dev.api.boavizta.org/docs)
   * Test the [dev API](https://dev.api.boavizta.org/)
-  * Test the [dev DataVizta](https://boavizta-dataviz.cmakers.io/cloudimpact)
+  * Test the [dev DataVizta](https://dev.dataviz.boavizta.org/cloudimpact)
 * If everything is OK, generate a new release from the [Releases page](https://github.com/Boavizta/boaviztapi/releases)
   * Create a new tag 'vx.x.x' as part of it
   * Automatically generate the release notes
