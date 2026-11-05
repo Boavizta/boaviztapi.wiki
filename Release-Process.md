@@ -11,7 +11,7 @@ The instructions below assume that you have commit rights on the project and hav
 * Check the dev Clever Cloud deployment 
   * Synchronize the branch `dev-clever` with your release 
     * Check out the upstream repo (i.e. `boavizta/boaviztapi`)
-    * `git checkout dev-clever && git reset --hard origin/dev-clever && git reset --hard origin/main`
+    * `git fetch origin && git checkout dev-clever && git reset --hard origin/main && git push --force-with-lease origin dev-clever`
   * Wait for the Github Action to generate the `requirements.txt` file on that branch (see [Github Actions](https://github.com/Boavizta/boaviztapi/actions))
   * Wait until it's deployed (check the version on https://dev.api.boavizta.org/docs)
   * Test the [dev API](https://dev.api.boavizta.org/)
