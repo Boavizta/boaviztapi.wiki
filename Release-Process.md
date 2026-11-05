@@ -24,7 +24,9 @@ The instructions below assume that you have commit rights on the project and hav
 * Update the main Clever Cloud deployment
   * Synchronize the branch `run-clever` with your tag
     * Check out the upstream repo (i.e. `boavizta/boaviztapi`)
-    * `git checkout run-clever && git reset --hard origin/run-clever && git reset --hard vx.y.z`
+    * `git fetch origin --tags && git checkout run-clever && git reset --hard vx.y.z`
+    * `git push --force-with-lease origin run-clever`
+* The push triggers the `Generate requirements.txt for clever branches` workflow, which commits `requirements.txt` onto `run-clever`. Check that it succeeds; the deployment uses that commit.
   * Wait for the [Github Action](https://github.com/Boavizta/boaviztapi/actions) to generate the `requirements.txt` file on that branch (see [Github Actions](https://github.com/Boavizta/boaviztapi/actions))
   * Wait for it to be deployed (check the version on https://api.boavizta.org/docs)
   * Test the [production API](https://api.boavizta.org/)
